@@ -204,7 +204,7 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '989764080521861');
 fbq('track', 'PageView');
-fbq('track', 'CompleteRegistration', {content_name:'Clase 3 claves rentabilidad'});
+try{if(sessionStorage.getItem('vl_lead')&&!sessionStorage.getItem('vl_cr')){sessionStorage.setItem('vl_cr','1');fbq('track', 'CompleteRegistration', {content_name:'Clase 3 claves rentabilidad'});}}catch(e){}
 </script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=989764080521861&ev=PageView&noscript=1"/></noscript>
@@ -331,7 +331,7 @@ src="https://www.facebook.com/tr?id=989764080521861&ev=PageView&noscript=1"/></n
 //   https://player.vimeo.com/video/123456789
 //   https://www.youtube.com/embed/XXXXXXXXXXX
 // Si acaba en .mp4 se reproduce con el reproductor del navegador.
-const VIDEO_URL='media/clase-3-claves.mp4';
+const VIDEO_URL='media/clase-3-claves.mp4?v=2';
 // Enlace del calendario de GHL (el "src" del iframe de incrustación), p. ej.
 //   https://api.leadconnectorhq.com/widget/booking/XXXXXXXXXXXX
 const CALENDAR_URL='';
@@ -351,10 +351,10 @@ const BOOKING_API=location.hostname==='localhost'?'http://localhost:3210/api/boo
     const ov=document.createElement('button');ov.type='button';ov.className='vid-play';ov.setAttribute('aria-label','Reproducir la clase');
     ov.innerHTML='<span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span>';
     ov.onclick=()=>el.play();
-    el.addEventListener('play',()=>{el.controls=true;ov.remove();});
+    el.addEventListener('playing',()=>{el.controls=true;ov.remove();});
     box.appendChild(ov);
     el.play().catch(()=>{});
-    el.addEventListener('play',()=>{if(window.fbq&&!window._vlPlay){window._vlPlay=1;fbq('trackCustom','ClassPlay');}},{once:true});
+    el.addEventListener('playing',()=>{if(window.fbq&&!window._vlPlay){window._vlPlay=1;fbq('trackCustom','ClassPlay');}},{once:true});
   }else{
     el=document.createElement('iframe');
     el.src=VIDEO_URL;el.title='Clase: 3 claves para llevarte más dinero al bolsillo';
