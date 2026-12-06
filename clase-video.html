@@ -11,7 +11,7 @@
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --ink:#141414;--ink2:#262523;--ink3:#4A4845;
+  --ink:#141414;--ink2:#262523;--ink3:#4A4845;--ink4:#6B6863;--cream:#FAF8F4;
   --white:#FFFFFF;--sand:#F4EEE3;--border:#D9D5CE;
   --gold:#8C6B3A;--gold-bright:#D2AE72;
   --olive:#55632F;--olive-bright:#9DAE6A;
@@ -40,7 +40,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit}
 .kicker{display:block;font-size:.85rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
 
 /* ── PASOS ── */
-.steps-bar{max-width:640px;margin:0 auto 1.75rem;display:flex;align-items:center;justify-content:center;gap:.5rem;font-size:.9rem;font-weight:600;color:var(--ink3)}
+.steps-bar{max-width:640px;margin:0 auto 1.25rem;display:flex;align-items:center;justify-content:center;gap:.5rem;font-size:.9rem;font-weight:600;color:var(--ink3)}
 .stp{display:flex;align-items:center;gap:.45rem;white-space:nowrap}
 .stp i{font-style:normal;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:.8rem;background:var(--white)}
 .stp--done i{background:var(--olive);border-color:var(--olive);color:var(--white)}
@@ -49,56 +49,33 @@ button{cursor:pointer;border:none;background:none;font-family:inherit}
 .stp-l{flex:0 1 28px;height:1.5px;background:var(--border)}
 
 /* ── CLASE ── */
-.clase{position:relative;overflow:hidden;padding:calc(40px + 2rem) 5% 3.5rem;text-align:center}
+.clase{position:relative;overflow:hidden;padding:calc(40px + 1.5rem) 5% 2.25rem;text-align:center}
 .clase-wave{position:absolute;right:0;bottom:0;width:100%;height:min(50%,480px);background:url(wave-hero.jpg) right bottom/cover no-repeat;opacity:.6;pointer-events:none;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 40%,#000 78%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 40%,#000 78%,transparent)}
 .clase-in{position:relative;z-index:1;max-width:900px;margin:0 auto}
-.clase-h1{font-size:clamp(1.9rem,6vw,3.2rem);font-weight:600;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.clase-h1{margin-bottom:1.5rem;font-size:clamp(1.9rem,6vw,3.2rem);font-weight:600;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
 .clase-h1 em{font-style:normal;color:var(--gold)}
-.clase-sub{font-size:1.15rem;color:var(--ink3);margin:1rem auto 1.75rem;max-width:560px}
 .vid-ratio{position:relative;width:100%;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:var(--ink);border:1px solid var(--border);box-shadow:0 30px 70px -30px rgba(20,20,20,.45)}
 .vid-play{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;cursor:pointer;background:linear-gradient(to top,rgba(20,20,20,.12),transparent 50%)}
 .vid-play span{width:clamp(64px,12vw,92px);height:clamp(64px,12vw,92px);border-radius:50%;background:var(--ink);color:var(--white);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 12px rgba(20,20,20,.14),0 18px 40px -10px rgba(20,20,20,.55);transition:transform .3s var(--ease)}
 .vid-play:hover span{transform:scale(1.08)}
 .vid-play svg{width:38%;height:38%;margin-left:6%}
 .vid-ratio iframe,.vid-ratio video{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--ink)}
-.clase-cta{margin-top:1.75rem}
-.clase-cta small{display:block;margin-top:.7rem;font-size:.95rem;font-weight:500;color:var(--ink3)}
 
 /* ── HUECO (solo visible mientras falta el enlace) ── */
 .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;padding:1.5rem;text-align:center;background:var(--sand);color:var(--ink3);font-size:1rem;font-weight:500}
 .ph svg{width:44px;height:44px;color:var(--gold)}
 .ph code{font-size:.85rem;background:var(--white);border:1px solid var(--border);border-radius:6px;padding:.1rem .45rem}
 
-/* ── RECAP ── */
-.sec{padding:4.5rem 5%}
-.sec-inner{max-width:1120px;margin:0 auto}
-.sec-h{font-size:clamp(1.8rem,5vw,2.7rem);font-weight:600;line-height:1.14;letter-spacing:-.015em;max-width:760px;text-wrap:balance}
-.sec-h em{font-style:normal;color:var(--gold)}
-.recap{display:grid;gap:1rem;margin-top:2rem}
-.recap-i{background:var(--sand);border:1px solid var(--border);border-radius:22px;padding:1.5rem 1.4rem}
-.recap-n{font-size:3.4rem;font-weight:600;line-height:.9;color:var(--gold);margin-bottom:.8rem}
-.recap-i h3{font-size:1.3rem;font-weight:600;line-height:1.2;margin-bottom:.4rem}
-.recap-i p{font-size:1.05rem;line-height:1.5;color:var(--ink2)}
-.recap-i--dark{background:var(--ink);border-color:var(--ink);color:var(--white)}
-.recap-i--dark .recap-n{color:var(--gold-bright)}
-.recap-i--dark p{color:rgba(255,255,255,.9)}
-.recap-end{margin-top:1.75rem;font-size:1.3rem;font-weight:600;line-height:1.3;max-width:640px}
-.recap-end em{font-style:normal;color:var(--gold)}
 
 /* ── RESERVA ── */
-.reserva{background:var(--ink);color:var(--white);position:relative;overflow:hidden;padding:4.5rem 5%;scroll-margin-top:40px}
-.reserva::before{content:'';position:absolute;width:560px;height:560px;right:-220px;top:-240px;border-radius:50%;background:radial-gradient(circle,rgba(157,174,106,.3),transparent 70%);pointer-events:none}
-.reserva-in{position:relative;max-width:1120px;margin:0 auto;display:grid;gap:2.25rem;align-items:start}
-.reserva .kicker{color:var(--gold-bright)}
-.reserva-h{font-size:clamp(2.2rem,6.4vw,3.6rem);font-weight:600;line-height:1.08;letter-spacing:-.02em}
-.reserva-h em{font-style:normal;color:var(--gold-bright)}
-.reserva-sub{font-size:1.15rem;color:rgba(255,255,255,.88);margin-top:1rem;max-width:520px}
-.call-list{list-style:none;display:grid;gap:1rem;margin-top:1.75rem}
-.call-list li{display:flex;gap:.9rem;align-items:flex-start}
-.call-n{flex:0 0 36px;width:36px;height:36px;border-radius:50%;background:var(--gold-bright);color:var(--ink);display:flex;align-items:center;justify-content:center;font-weight:600}
-.call-list b{display:block;font-size:1.15rem;font-weight:600;line-height:1.25}
-.call-list span{font-size:1rem;color:rgba(255,255,255,.78)}
-.cal{position:relative;background:var(--white);border-radius:24px;padding:.5rem;min-height:640px;overflow:hidden;box-shadow:0 30px 70px -30px rgba(0,0,0,.6);color:var(--ink)}
+.reserva{background:var(--ink);color:var(--white);position:relative;overflow:hidden;padding:2.75rem 5% 3.5rem;scroll-margin-top:40px}
+.reserva-in{position:relative;max-width:640px;margin:0 auto}
+.reserva-head{text-align:center;margin-bottom:1.5rem}
+.reserva-h{font-size:clamp(2rem,6vw,2.8rem);font-weight:600;line-height:1.1;letter-spacing:-.02em}
+.reserva-h{text-wrap:balance}
+.reserva-h em{font-style:normal;color:var(--gold-bright);white-space:nowrap}
+.reserva-sub{font-size:1.1rem;line-height:1.45;color:rgba(255,255,255,.85);margin:.7rem auto 0;max-width:34rem}
+.cal{position:relative;background:var(--white);border-radius:24px;padding:.5rem;min-height:420px;overflow:hidden;box-shadow:0 30px 70px -30px rgba(0,0,0,.6);color:var(--ink)}
 .cal iframe{display:block;width:100%;min-height:640px;border:0;border-radius:18px}
 .cal .ph{background:var(--white);border-radius:18px}
 
@@ -113,7 +90,7 @@ button{cursor:pointer;border:none;background:none;font-family:inherit}
 .bk-mh{display:flex;align-items:center;justify-content:space-between;margin-bottom:.7rem}
 .bk-mh b{font-size:1.1rem;font-weight:600}
 .bk-nav{display:flex;gap:.4rem}
-.bk-nav button{width:36px;height:36px;border-radius:50%;border:1px solid var(--border);background:var(--white);display:flex;align-items:center;justify-content:center;transition:background .15s,border-color .15s}
+.bk-nav button{width:40px;height:40px;border-radius:50%;border:1px solid var(--border);background:var(--white);display:flex;align-items:center;justify-content:center;transition:background .15s,border-color .15s}
 .bk-nav button:hover:not(:disabled){background:var(--sand);border-color:var(--gold)}
 .bk-nav button:disabled{opacity:.3;cursor:default}
 .bk-nav svg{width:16px;height:16px}
@@ -125,7 +102,7 @@ button.bk-d:hover{background:var(--cream);box-shadow:inset 0 0 0 1.5px var(--gol
 button.bk-d[aria-pressed="true"]{background:var(--ink);color:var(--white);box-shadow:none}
 .bk-dl{font-size:.82rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:1.3rem 0 .6rem}
 .bk-times{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:.5rem}
-.bk-time{padding:.7rem .4rem;border:1.5px solid var(--border);border-radius:999px;background:var(--white);font-weight:600;font-size:1rem;transition:border-color .15s,background .15s,color .15s}
+.bk-time{min-height:46px;padding:.7rem .4rem;border:1.5px solid var(--border);border-radius:999px;background:var(--white);font-weight:600;font-size:1rem;transition:border-color .15s,background .15s,color .15s}
 .bk-time:hover{border-color:var(--gold)}
 .bk-time[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--white)}
 .bk-hint{font-size:.95rem;color:var(--ink3);margin-top:1.2rem;text-align:center}
@@ -149,13 +126,9 @@ button.bk-d[aria-pressed="true"]{background:var(--ink);color:var(--white);box-sh
 .bk-ok p{margin-top:.6rem;font-size:1.05rem;color:var(--ink2)}
 .bk-ok a{color:var(--gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;word-break:break-all}
 
-/* ── BARRA FIJA MÓVIL ── */
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:900;padding:.75rem 5% calc(.75rem + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid var(--border);transform:translateY(110%);transition:transform .35s var(--ease)}
-.sticky.show{transform:none}
-.sticky .btn{display:flex;width:calc(100% - 2rem);max-width:24rem;margin:0 auto}
 
 /* ── FOOTER ── */
-footer{border-top:1px solid var(--border);padding:3rem 5% calc(3rem + 72px)}
+footer{border-top:1px solid var(--border);padding:2.5rem 5% calc(2.5rem + env(safe-area-inset-bottom))}
 .foot-in{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:1.1rem;align-items:center;text-align:center}
 .foot-logo{height:56px;width:auto;mix-blend-mode:multiply}
 .foot-copy{font-size:.9rem;color:var(--ink3)}
@@ -172,22 +145,21 @@ footer{border-top:1px solid var(--border);padding:3rem 5% calc(3rem + 72px)}
 
 @media(min-width:900px){
   .clase{padding:calc(40px + 2.5rem) 5% 4.5rem}
-  .sec{padding:6rem 5%}
-  .recap{grid-template-columns:repeat(3,1fr);gap:1.25rem}
-  .reserva{padding:6rem 5%}
-  .reserva-in{grid-template-columns:.85fr 1.15fr;gap:3.5rem}
-  .reserva-in>div:first-child{position:sticky;top:70px}
-  .sticky{display:none}
-  footer{padding-bottom:3rem}
+  .reserva{padding:3.5rem 5% 4.5rem}
   .foot-in{flex-direction:row;justify-content:space-between;text-align:left}
 }
-@media(max-width:899px){
-  .sec .kicker,.sec-h,.recap-end{text-align:center;margin-left:auto;margin-right:auto}
-  .reserva-in>div:first-child{text-align:center}
-  .reserva-sub{margin-left:auto;margin-right:auto}
-  .call-list{text-align:left}
-}
 @media(max-width:480px){
+  .reserva{padding:2rem 3% 2.5rem}
+  .cal{padding:.25rem;border-radius:20px;min-height:0}
+  .bk{padding:1rem .5rem 1.25rem}
+  .bk-grid{gap:.15rem}
+  .bk-d{width:100%;max-width:50px;font-size:1.05rem}
+  .bk-wd{font-size:.78rem}
+  .bk-nav button{width:44px;height:44px}
+  .bk-times{grid-template-columns:repeat(3,1fr)}
+  .bk-time{min-height:48px;font-size:1.05rem}
+  .bk-form input{min-height:50px;font-size:1rem}
+  .bk-btn{min-height:54px}
   .stp-t{display:none}
   .stp--now .stp-t{display:inline}
 }
@@ -242,7 +214,6 @@ src="https://www.facebook.com/tr?id=989764080521861&ev=PageView&noscript=1"/></n
     </div>
     <span class="kicker" data-reveal="fade">Tu clase · 5 minutos</span>
     <h1 class="clase-h1" data-reveal data-d="1">3 claves para <em>llevarte más dinero al bolsillo</em></h1>
-    <p class="clase-sub" data-reveal data-d="2">Dale al play. Al terminar, si quieres aplicarlo a tu clínica, reserva una llamada con nosotros justo debajo.</p>
 
     <div class="vid-ratio" id="vid" data-reveal data-d="2">
       <!-- HUECO: el vídeo se inserta aquí desde VIDEO_URL (ver script al final) -->
@@ -253,52 +224,16 @@ src="https://www.facebook.com/tr?id=989764080521861&ev=PageView&noscript=1"/></n
       </div>
     </div>
 
-    <div class="clase-cta" data-reveal data-d="1">
-      <a href="#reserva" class="btn btn--me"><img class="btn-av" src="equipo-web.jpg" alt="" width="46" height="46"><span>Habla con nosotros →</span></a>
-      <small>Reserva una llamada con Lorena y Christian cuando termines el vídeo.</small>
-    </div>
   </div>
   <div class="clase-wave" aria-hidden="true"></div>
-</section>
-
-<!-- ══ RECAP ══ -->
-<section class="sec" id="recap">
-  <div class="sec-inner">
-    <span class="kicker" data-reveal="fade">Para que no se te olvide</span>
-    <h2 class="sec-h" data-reveal data-d="1">Las 3 claves en <em>una mirada.</em></h2>
-    <div class="recap">
-      <article class="recap-i" data-reveal data-d="1">
-        <div class="recap-n">1</div>
-        <h3>Qué vendes</h3>
-        <p>Que un tratamiento sea fácil de vender no significa que sea el más rentable. Revisa cuáles estás promocionando.</p>
-      </article>
-      <article class="recap-i recap-i--dark" data-reveal data-d="2">
-        <div class="recap-n">2</div>
-        <h3>Cómo lo vendes</h3>
-        <p>Propuesta atractiva, comunicación que genere confianza y un proceso comercial que acompañe hasta la decisión.</p>
-      </article>
-      <article class="recap-i" data-reveal data-d="3">
-        <div class="recap-n">3</div>
-        <h3>Cómo conviertes</h3>
-        <p>Antes de buscar más contactos, mira cuántos reservan, cuántos asisten y cuántos contratan.</p>
-      </article>
-    </div>
-    <p class="recap-end" data-reveal>Una clínica rentable no es la que más pacientes atiende, sino <em>la que más gana.</em></p>
-  </div>
 </section>
 
 <!-- ══ RESERVA TU LLAMADA ══ -->
 <section class="reserva" id="reserva">
   <div class="reserva-in">
-    <div>
-      <span class="kicker" data-reveal="fade">Después de la clase</span>
-      <h2 class="reserva-h" data-reveal data-d="1">Reserva una llamada con <em>nosotros</em></h2>
-      <p class="reserva-sub" data-reveal data-d="2">Si crees que tu clínica podría ser bastante más rentable, hablemos. Elige el día y la hora que mejor te venga y te atendemos nosotros.</p>
-      <ul class="call-list" data-reveal data-d="2">
-        <li><span class="call-n">1</span><div><b>Nos cuentas tu situación</b><span>Cómo trabajas hoy y qué tratamientos quieres potenciar.</span></div></li>
-        <li><span class="call-n">2</span><div><b>Vemos juntos tus oportunidades</b><span>Qué puedes mejorar en lo que vendes, cómo lo vendes y cuánto conviertes.</span></div></li>
-        <li><span class="call-n">3</span><div><b>Que tu negocio te deje más dinero</b><span>Ese es el objetivo: que el esfuerzo termine en tu bolsillo.</span></div></li>
-      </ul>
+    <div class="reserva-head">
+      <h2 class="reserva-h" data-reveal>Habla con nosotros y descubre cómo tu clínica puede dejarte <em>más dinero</em></h2>
+      <p class="reserva-sub" data-reveal data-d="1">Cuéntanos tu caso y lo estudiamos contigo para que tu clínica sea más rentable. Elige tu hueco.</p>
     </div>
 
     <div class="cal" id="cal" data-reveal data-d="2">
@@ -310,9 +245,6 @@ src="https://www.facebook.com/tr?id=989764080521861&ev=PageView&noscript=1"/></n
     </div>
   </div>
 </section>
-
-<!-- ══ BARRA FIJA MÓVIL ══ -->
-<div class="sticky" id="sticky"><a href="#reserva" class="btn btn--me"><img class="btn-av" src="equipo-web.jpg" alt="" width="46" height="46"><span>Habla con nosotros →</span></a></div>
 
 <footer>
   <div class="foot-in">
@@ -497,12 +429,6 @@ const revObs=new IntersectionObserver(es=>{
 },{threshold:.08,rootMargin:'0px 0px -30px 0px'});
 document.querySelectorAll('[data-reveal]').forEach(el=>revObs.observe(el));
 
-// ── BARRA FIJA MÓVIL: visible mientras no estés ya en el calendario ──
-const sticky=document.getElementById('sticky'),resv=document.getElementById('reserva');
-let claseOut=false,resvIn=false;
-function updSticky(){sticky.classList.toggle('show',claseOut&&!resvIn);}
-new IntersectionObserver(([e])=>{claseOut=!e.isIntersecting&&e.boundingClientRect.top<0;updSticky();}).observe(document.querySelector('.clase-cta'));
-new IntersectionObserver(([e])=>{resvIn=e.isIntersecting;updSticky();},{threshold:.15}).observe(resv);
 </script>
 </body>
 </html>
